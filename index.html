@@ -1079,119 +1079,94 @@ new Chart(ctx, {
 </section>
 
 <script>
-const text = {
-id:{
-    nav_home:"Beranda",
-    nav_about:"Tentang",
-    nav_contact:"Hubungi",
+document.addEventListener("DOMContentLoaded", function () {
 
-    hero_title:"Mona Network dibuat di Indonesia dengan teknologi digital modern untuk aset crypto yang transparan.",
-    hero_desc:"Platform terpadu yang merevolusi industri properti dan digital di Indonesia.",
-    hero_btn:"Bergabung dengan Komunitas →",
+    const text = {
+        id: {
+            nav_home:"Beranda",
+            nav_about:"Tentang",
+            nav_contact:"Hubungi",
 
-    about_title:"Tentang Mona Network",
-    about_p1:"Mona Network lahir dari kedalaman bonding curve pump.fun sebagai simbol likuidtas murni.",
-    about_p2:"Visi kami adalah The Great Migration — mengubah energi komunitas memecoin menjadi ekosistem DeFi fungsional.",
+            hero_title:"Mona Network dibuat di Indonesia dengan teknologi digital modern untuk aset crypto yang transparan.",
+            hero_desc:"Platform terpadu yang merevolusi industri properti dan digital di Indonesia.",
+            hero_btn:"Bergabung dengan Komunitas →",
 
-    
-    ele_fashion_title:"Mona Fashion (Apparel & Brand Expansion)",
-    ele_fashion_desc:"Mona Fashion adalah lini bisnis pakaian resmi Mona Network yang berfokus pada produksi dan penjualan apparel berkualitas tinggi seperti kaos, hoodie, dan merchandise eksklusif. Brand ini dibangun untuk menggabungkan identitas komunitas Mona dengan tren fashion modern, di mana pemegang MONA mendapatkan manfaat khusus seperti akses early release, edisi terbatas, dan potensi integrasi reward berbasis ekosistem. Mona Fashion menjadi jembatan antara aset digital dan produk nyata yang memiliki nilai, fungsi, dan gaya hidup.",
+            about_title:"Tentang Mona Network",
+            about_p1:"Mona Network lahir dari kedalaman bonding curve pump.fun sebagai simbol likuidtas murni.",
+            about_p2:"Visi kami adalah The Great Migration — mengubah energi komunitas memecoin menjadi ekosistem DeFi fungsional.",
 
-    ele_staking_title:"Hydro Staking (Liquidity Engine)",
-    ele_staking_desc:"Mekanisme yang dirancang untuk menjaga stabilitas harga dan memberi penghargaan kepada pemegangjangka panjang (Diamond Hands).",
-    ele_staking_concept:"Konsep: Holder mengunci MONA untuk mendapatkan yield (imbal hasil).",
-    ele_staking_tier1:"Puddle Rank: Staking jangka pendek (Fleksibel) ",
-    ele_staking_tier2:"Ocean Rank: Staking jangka panjang dengan APY tertinggi dan akses prioritas ke fiturekosistem.",
+            ele_fashion_title:"Mona Fashion (Apparel & Brand Expansion)",
+            ele_fashion_desc:"Mona Fashion adalah lini bisnis pakaian resmi Mona Network yang berfokus pada produksi dan penjualan apparel berkualitas tinggi seperti kaos, hoodie, dan merchandise eksklusif. Brand ini dibangun untuk menggabungkan identitas komunitas Mona dengan tren fashion modern, di mana pemegang MONA mendapatkan manfaat khusus seperti akses early release, edisi terbatas, dan potensi integrasi reward berbasis ekosistem. Mona Fashion menjadi jembatan antara aset digital dan produk nyata yang memiliki nilai, fungsi, dan gaya hidup.",
 
-    ele_ai_title:"Mona AI Navigator",
-    ele_ai_desc:"Mona bukan sekadar maskot, dia adalah asisten cerdas berbasis Artificial Intelligence.",
-    ele_ai_feature1:"Bot analisis sentimen pasar yang terintegrasi di Telegram",
-    ele_ai_feature2:"Memberikan sinyal tren pasar, mendeteksi pergerakan dompet paus (whale wallet tracker),dan prediksi aliran likuiditas di jaringan Solana. Fitur ini eksklusif untuk holder MONA.",
+            contact_title:"Hubungi Kami",
+            contact_desc:"Silakan isi formulir berikut.",
+            contact_email:"📧 Email: **********",
+            contact_location:"📍 Jakarta, Indonesia",
 
-    ele_rwa_title:"Mona RWA (Real World Assets)",
-    ele_rwa_desc:"Membawa nilai aset dunia nyata ke dalam blockchain (Tokenisasi).",
-    ele_rwa_vision:"Visi: Membangun platform investasi fraksional dimana MONA digunakan sebagai alat tukar untukaset nyata yang berfokus pada sektor Air dan infrastruktur energi biru (Blue Energy). Inimemberikan nilai intrinsik nyata pada token di luar spekulasi pasar.",
+            form_name:"Nama Lengkap",
+            form_email:"Email",
+            form_message:"Pesan Anda...",
+            form_btn:"Kirim Pesan"
+        },
 
-    ele_nft_title:"Mona Droplets (Utility NFT)",
-    ele_nft_desc:"Koleksi seni digital yang berfungsi sebagai kunci akses VIP.",
-    ele_nft_collection:"Koleksi: 1,000 PFP Generatif Mona dengan atribut unik.",
-    ele_nft_utility:"Utilitas: Pemilik NFT mendapatkan Boost APY saat Staking, pengurangan biaya transaksi diplatform masa depan, dan akses eksklusif ke grup Alpha.",
+        en: {
+            nav_home:"Home",
+            nav_about:"About",
+            nav_contact:"Contact",
 
-    contact_title:"Hubungi Kami",
-    contact_desc:"Silakan isi formulir berikut.",
-    contact_email:"📧 Email: **********",
-    contact_location:"📍 Jakarta, Indonesia",
+            hero_title:"Mona Network is built in Indonesia using modern digital technology.",
+            hero_desc:"An integrated platform revolutionizing digital industries.",
+            hero_btn:"Join the Community →",
 
-    form_name:"Nama Lengkap",
-    form_email:"Email",
-    form_message:"Pesan Anda...",
-    form_btn:"Kirim Pesan"
-},
+            about_title:"About Mona Network",
+            about_p1:"Mona Network was born from the pump.fun bonding curve.",
+            about_p2:"Our vision is The Great Migration toward a functional DeFi ecosystem.",
 
-en:{
-    nav_home:"Home",
-    nav_about:"About",
-    nav_contact:"Contact",
+            ele_fashion_title:"Mona Fashion (Apparel & Brand Expansion)",
+            ele_fashion_desc:"Mona Fashion is the official apparel business line of Mona Network...",
 
-    hero_title:"Mona Network is built in Indonesia using modern digital technology.",
-    hero_desc:"An integrated platform revolutionizing digital industries.",
-    hero_btn:"Join the Community →",
+            contact_title:"Contact Us",
+            contact_desc:"Please fill out the form.",
+            contact_email:"📧 **********",
+            contact_location:"📍 Jakarta, Indonesia",
 
-    about_title:"About Mona Network",
-    about_p1:"Mona Network was born from the pump.fun bonding curve.",
-    about_p2:"Our vision is The Great Migration toward a functional DeFi ecosystem.",
+            form_name:"Full Name",
+            form_email:"Email",
+            form_message:"Your Message...",
+            form_btn:"Send Message"
+        }
+    };
 
+    function setLang(lang) {
 
-    ele_fashion_title: "Mona Fashion (Apparel & Brand Expansion)",
-    ele_fashion_desc: "Mona Fashion is the official apparel business line of Mona Network, focused on producing and distributing high-quality clothing such as t-shirts, hoodies, and exclusive merchandise. The brand is designed to merge Mona’s community identity with modern fashion trends, where MONA holders receive special benefits including early access releases, limited-edition drops, and potential ecosystem-based reward integrations. Mona Fashion serves as a bridge between digital assets and real-world products with tangible value, functionality, and lifestyle appeal.",
+        // 🔒 SAFE localStorage
+        try {
+            localStorage.setItem("lang", lang);
+        } catch (e) {
+            console.warn("localStorage blocked on this browser");
+        }
 
-    ele_staking_title: "Hydro Staking (Liquidity Engine)",
-    ele_staking_desc: "A mechanism designed to maintain price stability while rewarding long-term holders (Diamond Hands).",
-    ele_staking_concept: "Concept: Holders lock their MONA tokens to earn staking yield.",
-    ele_staking_tier1: "Puddle Rank: Short-term and flexible staking option.",
-    ele_staking_tier2: "Ocean Rank: Long-term staking with the highest APY and priority access to ecosystem features.",
+        document.documentElement.lang = lang;
 
-    ele_ai_title: "Mona AI Navigator",
-    ele_ai_desc: "Mona is not just a mascot, but an intelligent assistant powered by Artificial Intelligence.",
-    ele_ai_feature1: "Market sentiment analysis bot integrated with Telegram.",
-    ele_ai_feature2: "Provides market trend signals, whale wallet movement detection, and liquidity flow predictions on the Solana network. These features are exclusive to MONA holders.",
+        document.querySelectorAll("[data-lang]").forEach(el => {
+            el.textContent = text[lang][el.dataset.lang] || "";
+        });
 
-    ele_rwa_title: "Mona RWA (Real World Assets)",
-    ele_rwa_desc: "Bringing real-world asset value onto the blockchain through tokenization.",
-    ele_rwa_vision: "Vision: Building a fractional investment platform where MONA is used as a medium of exchange for real-world assets, with a primary focus on the water sector and blue energy infrastructure. This creates real intrinsic value for the token beyond market speculation.",
+        document.querySelectorAll("[data-lang-placeholder]").forEach(el => {
+            el.placeholder = text[lang][el.dataset.langPlaceholder] || "";
+        });
+    }
 
-    ele_nft_title: "Mona Droplets (Utility NFT)",
-    ele_nft_desc: "A digital art collection that functions as a VIP access key within the ecosystem.",
-    ele_nft_collection: "Collection: 1,000 generative Mona PFP NFTs with unique attributes.",
-    ele_nft_utility: "Utility: NFT holders receive staking APY boosts, reduced transaction fees on future platforms, and exclusive access to the Alpha group.",
+    let savedLang = "id";
+    try {
+        savedLang = localStorage.getItem("lang") || "id";
+    } catch (e) {}
 
-    contact_title:"Contact Us",
-    contact_desc:"Please fill out the form.",
-    contact_email:"📧 **********",
-    contact_location:"📍 Jakarta, Indonesia",
+    setLang(savedLang);
 
-    form_name:"Full Name",
-    form_email:"Email",
-    form_message:"Your Message...",
-    form_btn:"Send Message"
-}
-};
-
-function setLang(lang){
-    localStorage.setItem("lang",lang);
-    document.documentElement.lang = lang;
-
-    document.querySelectorAll("[data-lang]").forEach(el=>{
-        el.innerHTML = text[lang][el.dataset.lang] || "";
-    });
-
-    document.querySelectorAll("[data-lang-placeholder]").forEach(el=>{
-        el.placeholder = text[lang][el.dataset.langPlaceholder] || "";
-    });
-}
-
-setLang(localStorage.getItem("lang") || "id");
+});
 </script>
+
 
 
 
